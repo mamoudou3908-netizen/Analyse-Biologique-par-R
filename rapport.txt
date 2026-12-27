@@ -1,0 +1,18 @@
+
+Call:
+glm(formula = Diabete_num ~ Age + IMC, family = binomial, data = patients)
+
+Coefficients:
+              Estimate Std. Error z value Pr(>|z|)
+(Intercept) -1.292e+02  2.614e+05       0        1
+Age          3.465e+00  7.826e+03       0        1
+IMC         -4.621e-01  2.118e+03       0        1
+
+(Dispersion parameter for binomial family taken to be 1)
+
+    Null deviance: 4.4987e+00  on 3  degrees of freedom
+Residual deviance: 3.4123e-10  on 1  degrees of freedom
+AIC: 6
+
+Number of Fisher Scoring iterations: 23
+

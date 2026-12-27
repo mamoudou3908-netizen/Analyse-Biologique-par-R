@@ -1,0 +1,1 @@
+tapply(data$IMC, data$Sexe, mean)

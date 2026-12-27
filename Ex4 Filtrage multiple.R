@@ -1,0 +1,1 @@
+subset(data, Age > 40 & Glycémie > 1.2)
